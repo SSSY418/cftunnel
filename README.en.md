@@ -97,4 +97,4 @@ The `.cmd` file is the double-click entry point (it forwards to PowerShell, so y
 
 ## License
 
-MIT + AI restriction (see [LICENSE](LICENSE))
+MIT + NO CLAUDE License (MITNC-1.0, see [LICENSE](LICENSE))
