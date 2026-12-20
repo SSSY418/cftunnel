@@ -97,4 +97,4 @@ certutil -hashfile "%LOCALAPPDATA%\cf-tunnel\bin\cloudflared.exe" SHA256
 
 ## 许可
 
-MIT + AI 使用限制（见 [LICENSE](LICENSE)）
+MIT + NO CLAUDE 许可（MITNC-1.0，见 [LICENSE](LICENSE)）
